@@ -9,8 +9,12 @@ Preprints
 ======
 * [Chameleon<sup>+</sup>: A Heterogeneous and Disaggregated Accelerator System for Efficient RAG Serving](https://www.research-collection.ethz.ch/entities/publication/18202237-cd64-4f36-9008-dbf61cf0c0f7)  
   **Yongjun He\***, Wenqi Jiang\*, Marco Zeller, Roger Waleffe, Torsten Hoefler, Gustavo Alonso  
+* [SemMV: Materialized Views for Semantic Query Processing over
+Evolving Data](https://arxiv.org/pdf/2612.05260v1)  
+  Wanting Li, Hengze Lu, Zixin Wei, Shanghao Liu, **Yongjun He<sup>&#x2709;&#xFE0E;</sup>**, Wenqi Jiang
 
-(* denotes equal contribution.)
+(* denotes equal contribution.)  
+(&#x2709;&#xFE0E; denotes corresponding author.)
 
 First Author Publications
 ======
