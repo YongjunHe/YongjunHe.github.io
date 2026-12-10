@@ -7,6 +7,8 @@ author_profile: true
 
 Preprints
 ======
+* [MixLoop: Mixed-Depth Serving of Looped Language Models via Model-System Co-Design](https://arxiv.org/abs/2612.15467)  
+  **Yongjun He\***, Boran Han\*, Annan Yu\*, Yu Huang, Xiyuan Zhang, Bernie Wang, Shuai Zhang  
 * [Chameleon<sup>+</sup>: A Heterogeneous and Disaggregated Accelerator System for Efficient RAG Serving](https://www.research-collection.ethz.ch/entities/publication/18202237-cd64-4f36-9008-dbf61cf0c0f7)  
   **Yongjun He\***, Wenqi Jiang\*, Marco Zeller, Roger Waleffe, Torsten Hoefler, Gustavo Alonso  
 * [SemMV: Materialized Views for Semantic Query Processing over
